@@ -1,0 +1,9 @@
+{
+  "name": "repro",
+  "private": true,
+  "packageManager": "pnpm@10.21.0",
+  "scripts": {},
+  "dependencies": {
+    "react": "catalog:"
+  }
+}
